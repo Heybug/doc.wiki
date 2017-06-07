@@ -1,5 +1,5 @@
-# Some records!
 # css设置文字不换行
+
 ``` css
  overflow:hidden;
  text-overflow:ellipsis;
