@@ -1,10 +1,15 @@
 # css设置文字不换行
 
 ``` css
- overflow:hidden;
+overflow:hidden;
  text-overflow:ellipsis;
  white-space:nowrap;
  width:210px;
+// 多行不换行
+display: -webkit-box;
+-webkit-box-orient: vertical;
+-webkit-line-clamp: 3;
+overflow: hidden;
 ```
 
 # display:flex 兼容
